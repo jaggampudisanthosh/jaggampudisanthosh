@@ -114,11 +114,13 @@ Thanks for visiting my profile! 🚀
 </p>
 
 
+
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=jaggampudisanthosh&theme=tokyonight&hide_border=true" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=jaggampudisanthosh&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata" width="70%" />
 </p>
+
 
 
 
